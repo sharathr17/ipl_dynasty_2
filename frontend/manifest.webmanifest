@@ -1,0 +1,25 @@
+{
+  "name": "IPL Franchise Dynasty Simulator 2",
+  "short_name": "IPL Dynasty 2",
+  "description": "T20 cricket franchise auction, live stadium match simulator, and multi-season career manager.",
+  "start_url": "/play",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0c0f14",
+  "theme_color": "#0c0f14",
+  "icons": [
+    {
+      "src": "/static/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/static/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

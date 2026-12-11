@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c0f14" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Play IPL Franchise Dynasty Simulator 2 | Live Auction &amp; T20 Match Simulator</title>
+  <meta name="description" content="Launch your IPL Franchise Dynasty Simulator 2 session: sign in or play as guest, bid in the live auction, and simulate T20 matches ball-by-ball." />
+  <link rel="canonical" href="https://ipldynasty2.com/play" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+  <div id="toast-container" class="fixed top-3 left-3 right-3 sm:left-auto sm:top-4 sm:right-4 z-50 flex flex-col gap-2 sm:max-w-sm pointer-events-none"></div>
+  <div id="global-loading" class="hidden fixed inset-0 z-40 bg-black/40 items-center justify-center p-4">
+    <div class="panel p-5 w-full max-w-sm shadow-subtle space-y-3" aria-busy="true" aria-label="Loading">
+      <div class="skeleton skeleton-line w-36"></div>
+      <div class="skeleton skeleton-line w-full"></div>
+      <div class="skeleton skeleton-line" style="width: 75%;"></div>
+    </div>
+  </div>
+  <div id="app-root" class="min-h-screen flex flex-col">
+    <div class="max-w-6xl mx-auto w-full px-3 sm:px-4 py-6 sm:py-8 grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6">
+      <div class="lg:col-span-7 skeleton-card space-y-4">
+        <div class="skeleton skeleton-line" style="width: 45%; height: 1.5rem;"></div>
+        <div class="skeleton skeleton-line w-full"></div>
+        <div class="skeleton" style="height: 11rem;"></div>
+      </div>
+      <div class="lg:col-span-5 skeleton-card space-y-4">
+        <div class="skeleton skeleton-line" style="width: 55%; height: 1.5rem;"></div>
+        <div class="skeleton" style="height: 5rem;"></div>
+        <div class="skeleton" style="height: 5rem;"></div>
+      </div>
+    </div>
+  </div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
